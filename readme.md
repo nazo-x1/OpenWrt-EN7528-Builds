@@ -10,4 +10,4 @@ OpenWrt for EN7528 devices including:
 Ethernet or wifi yet. You can only communicate with it using UART.
 Drivers for these devices have not yet been written.
 
-LAST BUILD: Feb 15 2026
+LAST BUILD: Feb 16 2026
